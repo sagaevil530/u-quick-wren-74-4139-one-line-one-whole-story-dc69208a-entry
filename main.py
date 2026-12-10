@@ -13,7 +13,7 @@ import os
 STORY = (
     "Every Sunday Mara set two plates, one for herself and one for the "
     "husband who left eleven years ago; tonight she set only one \u2014 "
-    "and the empty chair, for the first time, felt like hers, not his."
+    "and the empty chair finally became hers, not his."
 )
 
 
